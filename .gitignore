@@ -1,0 +1,10 @@
+
+# ignore large videos
+*.avi
+*.mp4
+*.mov
+
+# ignore large videos
+*.avi
+*.mp4
+*.mov
